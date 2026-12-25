@@ -10,6 +10,5 @@
     "url": "https://shopeasy.ai"
   },
   "homepage": "https://shopeasy.ai",
-  "skills": "./skills",
-  "mcpServers": "./.mcp.json"
+  "skills": "./skills"
 }

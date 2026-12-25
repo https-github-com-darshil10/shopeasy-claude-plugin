@@ -4,17 +4,11 @@ Connect your Shopeasy store to Claude to manage products, categories, inventory,
 
 ## What This Plugin Can Do
 
-When connected to your Shopeasy store (`https://api.shopeasy.ai/mcp/sse`), this plugin's tools can:
+When connected to your Shopeasy store, this plugin's tools can:
 - **Create, update, and publish** products, categories, blog posts, blog categories, portfolio items, FAQs, and custom field schemas.
-- **Modify** inventory levels, product prices/status in bulk, customer profiles/addresses, SEO meta tags, and storefront theme files on disk.
-- **Create** promotional discount/coupon codes.
+- **Modify** inventory levels, product prices and status in bulk, customer profiles and addresses, SEO meta tags, and storefront theme files.
+- **Create** promotional discount and coupon codes.
 - **Read and analyze** store info, products, categories, inventory, orders, customers, and sales analytics.
-
-## Setup
-
-1. Install the **Shopeasy** plugin in Claude.
-2. Connect your Shopeasy store via OAuth when prompted.
-3. Start chatting with Claude to manage your store.
 
 ## Support & Links
 
