@@ -2,6 +2,9 @@
   "name": "shopeasy",
   "version": "1.0.0",
   "description": "Build, manage, and analyze your Shopeasy store (products, categories, inventory, orders, customers, discounts, SEO, and themes).",
+  "license": "MIT",
+  "icon": "./.claude-plugin/icon.jpg",
+  "privacyPolicyUrl": "https://shopeasy.ai/privacy-policy",
   "author": {
     "name": "Shopeasy",
     "url": "https://shopeasy.ai"
