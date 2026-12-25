@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "shopeasy": {
+      "type": "sse",
+      "url": "https://api.shopeasy.ai/mcp/sse"
+    }
+  }
+}

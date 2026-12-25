@@ -1,0 +1,12 @@
+{
+  "name": "shopeasy",
+  "version": "1.0.0",
+  "description": "Build, manage, and analyze your Shopeasy store (products, categories, inventory, orders, customers, discounts, SEO, and themes).",
+  "author": {
+    "name": "Shopeasy",
+    "url": "https://shopeasy.ai"
+  },
+  "homepage": "https://shopeasy.ai",
+  "skills": "./skills",
+  "mcpServers": "./.mcp.json"
+}
