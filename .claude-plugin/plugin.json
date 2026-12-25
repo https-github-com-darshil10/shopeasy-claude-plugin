@@ -1,14 +1,20 @@
 {
   "name": "shopeasy",
-  "version": "1.0.0",
-  "description": "Build, manage, and analyze your Shopeasy store (products, categories, inventory, orders, customers, discounts, SEO, and themes).",
+  "displayName": "Shopeasy",
+  "version": "1.0.1",
+  "description": "Shopeasy for Claude makes running and growing your online store as easy as having a conversation. Connect your Shopeasy store to create, update, and publish products, categories, blog posts, portfolio items, FAQs, and storefront theme files; manage inventory across locations; create discount codes; review and update orders and customer details; update SEO metadata and custom fields; and pull analytics on your store's performance.",
   "license": "MIT",
   "icon": "./.claude-plugin/icon.jpg",
-  "privacyPolicyUrl": "https://shopeasy.ai/privacy-policy",
+  "keywords": ["ecommerce", "store", "shopify", "inventory", "orders", "analytics", "seo"],
   "author": {
     "name": "Shopeasy",
     "url": "https://shopeasy.ai"
   },
   "homepage": "https://shopeasy.ai",
+  "repository": "https://github.com/https-github-com-darshil10/shopeasy-claude-plugin",
+  "documentationUrl": "https://help.shopeasy.ai",
+  "supportUrl": "https://help.shopeasy.ai",
+  "privacyPolicyUrl": "https://shopeasy.ai/privacy-policy",
+  "termsOfServiceUrl": "https://shopeasy.ai/terms-conditions",
   "skills": "./skills"
 }
