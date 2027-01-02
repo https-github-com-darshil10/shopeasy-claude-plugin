@@ -1,6 +1,6 @@
 {
   "name": "shopeasy",
-  "version": "1.0.3",
+  "version": "1.0.4",
   "description": "Connect your Shopeasy store to create, update, and publish products, categories, blog posts, portfolio items, FAQs, and storefront theme files; manage inventory across locations; create discount codes; review and update orders and customer details; update SEO metadata and custom fields; and pull analytics on your store's performance.",
   "license": "MIT",
   "icon": "./.claude-plugin/icon.jpg",
